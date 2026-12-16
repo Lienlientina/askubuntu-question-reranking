@@ -1,0 +1,13 @@
+{
+  "model": "svm",
+  "params": {
+    "C": 0.01,
+    "class_weight": null
+  },
+  "queries": 200,
+  "excluded": 11,
+  "evaluated": 189,
+  "hits": 143,
+  "hit_at_3": 0.7566137566137566,
+  "mrr": 0.688202077315793
+}

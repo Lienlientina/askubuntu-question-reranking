@@ -1,0 +1,13 @@
+{
+  "model": "knn",
+  "params": {
+    "n_neighbors": 50,
+    "weights": "uniform"
+  },
+  "queries": 200,
+  "excluded": 11,
+  "evaluated": 189,
+  "hits": 141,
+  "hit_at_3": 0.746031746031746,
+  "mrr": 0.6268506231538813
+}

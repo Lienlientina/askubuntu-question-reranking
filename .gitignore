@@ -1,4 +1,24 @@
-/WORKLOG.md
-/data/processed/
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+
+# Generated datasets
+data/processed/
+
+# Trained machine learning models
+trained_models/
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example

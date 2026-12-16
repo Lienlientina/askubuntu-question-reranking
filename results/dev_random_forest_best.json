@@ -1,0 +1,14 @@
+{
+  "model": "random_forest",
+  "params": {
+    "max_depth": 10,
+    "min_samples_leaf": 1,
+    "n_estimators": 50
+  },
+  "queries": 200,
+  "excluded": 11,
+  "evaluated": 189,
+  "hits": 151,
+  "hit_at_3": 0.798941798941799,
+  "mrr": 0.6604190774125415
+}

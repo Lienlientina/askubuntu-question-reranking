@@ -1,0 +1,13 @@
+{
+  "model": "decision_tree",
+  "params": {
+    "max_depth": 5,
+    "min_samples_leaf": 1
+  },
+  "queries": 200,
+  "excluded": 11,
+  "evaluated": 189,
+  "hits": 140,
+  "hit_at_3": 0.7407407407407407,
+  "mrr": 0.6682373812859339
+}

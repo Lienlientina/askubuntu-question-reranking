@@ -4,15 +4,16 @@ Can a classifier move a related Ask Ubuntu question into the first three search 
 
 ## Progress
 
-**The dev BM25 baseline is verified.** Next, train and tune four classifiers using the same evaluation rules.
+**Model training, dev tuning, frozen test evaluation and query-level case analysis are complete.** Random Forest improved dev Hit@3 from 76.19% to 79.89%, but no classifier surpassed BM25 on test.
 
 - [x] Verify the source files, question IDs and official query splits.
 - [x] Clean and sample training pairs. Check candidate and score alignment on dev and test.
 - [x] Run a preliminary BM25 check on dev.
 - [x] Build and validate four text features for each split.
 - [x] Implement a shared ranking evaluator and verify all 4,000 dev rankings against the raw data.
-- [ ] Tune Linear SVM, k-NN, Decision Tree and Random Forest on dev.
-- [ ] Freeze settings, evaluate on test and inspect examples where rankings improved or worsened.
+- [x] Tune Linear SVM, k-NN, Decision Tree and Random Forest on dev.
+- [x] Freeze settings, evaluate on test and inspect examples where rankings improved or worsened.
+- [x] Implement and verify a plotting script for the experimental results.
 - [ ] Write the 2–4 page report with results, limitations, references and AI usage disclosure.
 
 ## Reproduce preprocessing
@@ -119,10 +120,173 @@ Import-Csv results/dev_bm25_rankings.csv | Where-Object query_id -eq 485183 | Se
 
 The first four labels are 0, 0, 0, 1. Candidate 410134 ranks fourth, so this query contributes 0 to Hit@3 and 0.25 to MRR.
 
-## Experiment plan
+## Experiment design
 
-1. Use the verified dev BM25 results as the reference for model selection.
-2. Score the same candidates with each classifier. Select settings by dev Hit@3, using MRR to break ties. Break equal ranking scores by ascending numeric candidate ID.
-3. Compare the frozen models with BM25 on test. Count queries that gain or lose a top-three hit and examine examples of both outcomes when available.
+1. Train each classifier on the same training pairs using the four text features only. BM25 scores, question IDs and labels are not input features.
+2. Tune each classifier on dev by maximizing Hit@3, breaking ties with MRR. Equal candidate scores are ordered by ascending numeric candidate ID.
+3. Freeze each classifier's selected settings and fitted model. Evaluate the saved models on the official test candidates without refitting or further tuning.
+4. Compare each method with BM25 on the same split and count queries that gain or lose a top-three hit.
 
 **Hit@3** is the fraction of evaluated queries with a relevant question in the top three. **MRR** averages the reciprocal rank of the first relevant question. Excluding queries with no relevant candidates leaves 189 dev and 186 test queries for every method.
+
+## Train and tune classifiers
+
+Install the remaining dependencies after building feature matrices.
+
+```sh
+python -m pip install joblib matplotlib
+python train.py
+```
+
+[train.py](train.py) trains and evaluates 48 parameter combinations across four classifiers. Linear SVM and k-NN use a StandardScaler fitted on training features only, while the tree-based models use the original feature values. Linear SVM ranks candidates using its decision function; the other classifiers use the predicted probability of the positive class. The random seed is 42 for SVM and the tree-based models.
+
+To run individual classifiers instead:
+
+```sh
+python train.py --model svm
+python train.py --model knn
+python train.py --model decision_tree
+python train.py --model random_forest
+```
+
+| Model | Hyperparameter search |
+| --- | --- |
+| Linear SVM | `C`: 0.01, 0.1, 1, 10; `class_weight`: None, balanced |
+| k-NN | `n_neighbors`: 3, 5, 10, 20, 50; `weights`: uniform, distance |
+| Decision Tree | `max_depth`: 3, 5, 10, None; `min_samples_leaf`: 1, 5, 20 |
+| Random Forest | `n_estimators`: 50, 100, 200; `max_depth`: 5, 10, None; `min_samples_leaf`: 1, 5 |
+
+### Selected hyperparameters
+
+| Model | Best settings on dev |
+| --- | --- |
+| Linear SVM | `C=0.01`, `class_weight=None` |
+| k-NN | `n_neighbors=50`, `weights="uniform"` |
+| Decision Tree | `max_depth=5`, `min_samples_leaf=1` |
+| Random Forest | `n_estimators=50`, `max_depth=10`, `min_samples_leaf=1` |
+
+The best fitted model for each classifier is saved as `trained_models/{model}.joblib`. The dev comparison table is saved to `results/dev_model_summary.csv`; per-model parameter trials, best settings, per-query summaries and rankings are also exported.
+
+## Final test evaluation
+
+Run the following after all four classifiers have been trained.
+
+```sh
+python test_models.py
+```
+
+[test_models.py](test_models.py) loads the four saved classifiers and scores the unchanged test candidates. It also evaluates BM25 on the same test pairs and exports the comparison table to `results/test_model_summary.csv`. The test script does not fit models or select hyperparameters.
+
+## Experimental results
+
+The following results are from the completed experiments. Hit counts are calculated over 189 valid dev queries and 186 valid test queries.
+
+### Dev results
+
+| Method | Hits | Hit@3 | MRR |
+| --- | ---: | ---: | ---: |
+| BM25 | 144/189 | 76.19% | 0.659864 |
+| Linear SVM | 143/189 | 75.66% | **0.688202** |
+| k-NN | 141/189 | 74.60% | 0.626851 |
+| Decision Tree | 140/189 | 74.07% | 0.668237 |
+| Random Forest | 151/189 | **79.89%** | 0.660419 |
+
+### Test results
+
+| Method | Hits | Hit@3 | MRR |
+| --- | ---: | ---: | ---: |
+| BM25 | 146/186 | **78.49%** | **0.680278** |
+| Linear SVM | 145/186 | 77.96% | 0.666051 |
+| k-NN | 145/186 | 77.96% | 0.616312 |
+| Decision Tree | 129/186 | 69.35% | 0.585765 |
+| Random Forest | 142/186 | 76.34% | 0.646574 |
+
+Random Forest was selected as the strongest classifier on dev by Hit@3 (79.89%, a gain of 3.70 percentage points over BM25). Linear SVM achieved the highest dev MRR (0.688202). On test, BM25 achieved the best Hit@3 and MRR. Linear SVM and k-NN were closest to its Hit@3, each falling short by one successful query. Linear SVM had the higher test MRR of the two, but this observation does not change the model selection made on dev.
+
+## Query-level case analysis
+
+```sh
+python analysis.py
+```
+
+[analysis.py](analysis.py) compares each model's test rankings against BM25. An improved query changes from a top-three miss to a hit; a worsened query changes from a hit to a miss. Unchanged means the hit status is unchanged, not necessarily the exact rank. Queries without relevant candidates are excluded.
+
+| Model | Improved | Worsened | Unchanged | Net hits | Hit@3 change (pp) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Linear SVM | 23 | 24 | 139 | -1 | -0.54 |
+| k-NN | 23 | 24 | 139 | -1 | -0.54 |
+| Decision Tree | 20 | 37 | 129 | -17 | -9.14 |
+| Random Forest | 24 | 28 | 134 | -4 | -2.15 |
+
+While no classifier improved overall test Hit@3, every classifier improved at least 20 individual queries. Random Forest improved 24 but worsened 28, leaving a net loss of four hits. Decision Tree had the largest net loss.
+
+### Improvement example
+
+Query 25746: "/etc/x11/xorg.conf doesn't exist?"
+
+The relevant candidate 166968 ("/etc/x11/xorg.conf file is not available") moved from rank 8 under BM25 to rank 1 under all four classifiers. Its title cosine similarity was approximately 0.558, compared with 0.015 for the original BM25 top-ranked candidate. The relevant candidate also had a title length difference of 0. This illustrates a case where title similarity may help reranking.
+
+### Worsening example
+
+Query 20015: "Firefox application associations not working"
+
+The relevant candidate 79592 ("firefox: open downloaded files with system default application") fell from rank 2 under BM25 to rank 4 under Linear SVM and k-NN. An unrelated candidate about editing file type associations had a higher title cosine similarity (0.498 versus 0.283 for the relevant candidate). Similar vocabulary without the same specific issue may explain this error; the feature scores alone do not establish which feature caused the prediction.
+
+The script exports the aggregate hit changes, per-query comparisons, and up to three examples of each outcome per model. Example selection is deterministic by query ID.
+
+## Visualize results
+
+```sh
+python plot_results.py
+```
+
+[plot_results.py](plot_results.py) reads the dev, test and case summary CSV files and exports three 300 DPI PNG figures to `results/figures/`:
+
+- `hit_at_3.png`: Dev and test Hit@3 comparison.
+- `mrr.png`: Dev and test MRR comparison.
+- `query_changes.png`: Improved vs. worsened test queries.
+
+## Reproduce the complete experiment
+
+After downloading the raw data and installing the dependencies, run these scripts from the repository root in order.
+
+```sh
+python preprocess.py
+python features.py
+python evaluation.py
+python train.py
+python test_models.py
+python analysis.py
+python plot_results.py
+```
+
+### Generated outputs
+
+| Path | Contents |
+| --- | --- |
+| `results/dev_model_summary.csv` | Dev metrics and selected parameters |
+| `results/dev_{model}_tuning.csv` | All dev parameter trials |
+| `results/dev_{model}_best.json` | Selected parameters and metrics |
+| `trained_models/{model}.joblib` | Four fitted classifiers, including preprocessing pipelines where applicable |
+| `results/test_model_summary.csv` | Final test metrics for BM25 and the four classifiers |
+| `results/{split}_{method}_rankings.csv` | Per-candidate scores, labels and ranks |
+| `results/{split}_{method}_queries.csv` | Per-query evaluation metrics |
+| `results/test_case_summary.csv` | Improved, worsened and unchanged hit counts |
+| `results/test_query_comparison.csv` | Query-level rank and metric changes |
+| `results/test_case_examples.csv` | Example queries, candidate titles, scores, ranks and features |
+| `results/figures/` | Three result visualizations |
+
+## Limitations and conclusion
+
+- Training negatives are randomly sampled, while dev and test negatives come from BM25 search results. The latter may be harder to distinguish, creating a possible train/evaluation mismatch.
+- The four lexical features capture title/body similarity and title length, but they do not directly represent semantic meaning or whether the answers solve the same problem.
+- The experiment reranks only the 20 supplied candidates. Queries without a relevant candidate cannot be improved by reranking alone and are excluded from the aggregate metrics.
+- The dev-to-test differences may reflect split differences or model selection on dev; these results alone do not establish overfitting or a statistically significant difference.
+
+Random Forest improved dev Hit@3, but the gains did not generalize to an overall improvement over BM25 on test. The query-level analysis shows that learned reranking can help some queries while harming others. Under the current four-feature setup, BM25 remains the strongest overall test method. Future work could investigate harder training negatives, richer semantic features or combining BM25 with learned relevance scores, evaluated using a fresh held-out test set.
+
+## Dataset reference
+
+- [Ask Ubuntu dataset](https://github.com/taolei87/askubuntu) (official corpus and query splits used in this project).
+
+The final 2–4 page report will include the results, limitations, references and AI usage disclosure.

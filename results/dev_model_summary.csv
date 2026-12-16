@@ -1,0 +1,6 @@
+model,params,queries,excluded,evaluated,hits,hit_at_3,mrr
+bm25,{},200,11,189,144,0.7619047619047619,0.6598640043084487
+svm,"{""C"": 0.01, ""class_weight"": null}",200,11,189,143,0.7566137566137566,0.688202077315793
+knn,"{""n_neighbors"": 50, ""weights"": ""uniform""}",200,11,189,141,0.746031746031746,0.6268506231538813
+decision_tree,"{""max_depth"": 5, ""min_samples_leaf"": 1}",200,11,189,140,0.7407407407407407,0.6682373812859339
+random_forest,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""n_estimators"": 50}",200,11,189,151,0.798941798941799,0.6604190774125415

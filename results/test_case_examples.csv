@@ -1,0 +1,169 @@
+comparison_model,outcome,method,query_id,query_title,rank,candidate_id,candidate_title,label,score,title_cosine,body_cosine,title_jaccard,title_length_diff
+svm,improved,bm25,22667,why is the firewall disabled by default ?,1,30781,see configured rules even when inactive,0,47.754787,0.0,0.3794188590778163,0.0,2
+svm,improved,bm25,22667,why is the firewall disabled by default ?,2,256068,firewall ufw is `` enable and active '' but gufw is off,0,40.43027,0.2779279715523712,0.4273894950530378,0.1176470588235294,4
+svm,improved,bm25,22667,why is the firewall disabled by default ?,3,417998,why ubuntu firewall not showing verbose ?,0,39.037132,0.4070685676442568,0.2225785126445767,0.25,1
+svm,improved,bm25,22667,why is the firewall disabled by default ?,4,448206,ufw firewall disabled - how to turn it back on ?,1,37.397774,0.4550893281703155,0.2729982989345713,0.1875,3
+svm,improved,svm,22667,why is the firewall disabled by default ?,1,15564,ubuntu comes with firewall by default ?,0,2.721722358812151,0.5933760836652182,0.2391638605062949,0.3636363636363636,1
+svm,improved,svm,22667,why is the firewall disabled by default ?,2,448206,ufw firewall disabled - how to turn it back on ?,1,2.255499707588758,0.4550893281703155,0.2729982989345713,0.1875,3
+svm,improved,svm,22667,why is the firewall disabled by default ?,3,256068,firewall ufw is `` enable and active '' but gufw is off,0,1.9455021306035551,0.2779279715523712,0.4273894950530378,0.1176470588235294,4
+svm,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,1,10036,why when i log in my two screens shows the same image automatically ?,0,97.729546,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+svm,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,2,88476,graphics driver for intel mobile 4 chipset,0,97.48037,0.0,0.3406432952355667,0.0,2
+svm,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,3,121978,graphics driver update for dell v3400,0,89.18885,0.0,0.3264020806186377,0.0,1
+svm,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,8,166968,/etc/x11/xorg.conf file is not available,1,83.073975,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+svm,improved,svm,25746,/etc/x11/xorg.conf does n't exist ?,1,166968,/etc/x11/xorg.conf file is not available,1,3.043700194294306,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+svm,improved,svm,25746,/etc/x11/xorg.conf does n't exist ?,2,10036,why when i log in my two screens shows the same image automatically ?,0,0.4689658314226859,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+svm,improved,svm,25746,/etc/x11/xorg.conf does n't exist ?,3,363327,ubuntu 13.10 secondary monitor - does n't redraw properly,0,0.2306041044930253,0.1139112537309505,0.250328529589619,0.1666666666666666,4
+svm,improved,bm25,42281,change default 'open with ' for document folder,1,409436,ubuntu 13.10 documents folder disappeared,0,34.634598,0.1293319355012428,0.309900293394804,0.0833333333333333,3
+svm,improved,bm25,42281,change default 'open with ' for document folder,2,473946,document 's default location has been changed,0,31.05635,0.2920070849167752,0.2534369237541346,0.1538461538461538,1
+svm,improved,bm25,42281,change default 'open with ' for document folder,3,360159,how can i change the default folder location that nautilus opens ?,0,30.915524,0.2738974042976588,0.1106836692691091,0.1764705882352941,4
+svm,improved,bm25,42281,change default 'open with ' for document folder,4,42278,change default `` open with '' for documents directory,1,30.376884,0.2827949515655393,0.302133558593991,0.3076923076923077,1
+svm,improved,svm,42281,change default 'open with ' for document folder,1,425327,ca n't change to document directory,0,1.715816381921782,0.3909497922716262,0.2270764760337737,0.1666666666666666,2
+svm,improved,svm,42281,change default 'open with ' for document folder,2,473946,document 's default location has been changed,0,1.263540683203646,0.2920070849167752,0.2534369237541346,0.1538461538461538,1
+svm,improved,svm,42281,change default 'open with ' for document folder,3,42278,change default `` open with '' for documents directory,1,1.2530704058859312,0.2827949515655393,0.302133558593991,0.3076923076923077,1
+svm,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,1,137399,minecraft server automaticly moves to home folder,0,58.524086,0.1805662334516702,0.2690145364526676,0.1764705882352941,6
+svm,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,2,201266,can i install ubuntu one server on my private cloud ?,1,53.827644,0.2588390421360631,0.2521520716274024,0.2631578947368421,2
+svm,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,3,318081,gui for server editions,0,50.968746,0.0939462168477446,0.2543417824981922,0.0625,9
+svm,worsened,svm,3678,how to make my own dropbox / ubuntu one server at home ?,1,295019,how to make home pc into ubuntu server,0,1.6969731200485758,0.4279537357262518,0.2248807640205406,0.4,5
+svm,worsened,svm,3678,how to make my own dropbox / ubuntu one server at home ?,2,78876,how to set-up my own cloud server ?,0,1.5602692544142005,0.3760249561003949,0.2643790407034013,0.4,5
+svm,worsened,svm,3678,how to make my own dropbox / ubuntu one server at home ?,3,355221,starting dropbox on its own without any user intervention,0,1.4952885137389216,0.3060035252058798,0.2733678424148095,0.1,4
+svm,worsened,svm,3678,how to make my own dropbox / ubuntu one server at home ?,5,130414,ubuntu in virtualbox in dropbox or cloud ?,1,0.965174544706761,0.2447672981530508,0.2474693609954371,0.1764705882352941,5
+svm,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,1,187395,download wubi 10.04,1,36.30994,0.0,0.2408035441663942,0.0,8
+svm,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,2,96237,where can i find gnome-classic themes ?,0,35.851852,0.2989586272680275,0.2845848200245455,0.3846153846153846,4
+svm,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,3,293948,where to find older source & binary package versions ?,0,35.776085,0.3549157236685669,0.1821627218485323,0.2352941176470588,1
+svm,worsened,svm,12360,where can i find a repository for older unsupported releases ?,1,199492,where can i find my unity to download,0,1.4666343545402638,0.3507619405368964,0.2462214531128095,0.2666666666666666,3
+svm,worsened,svm,12360,where can i find a repository for older unsupported releases ?,2,425246,where can i find btnx ?,0,1.4557498679646694,0.4892268010780704,0.0839135847133703,0.4166666666666667,5
+svm,worsened,svm,12360,where can i find a repository for older unsupported releases ?,3,293948,where to find older source & binary package versions ?,0,1.250548914981631,0.3549157236685669,0.1821627218485323,0.2352941176470588,1
+svm,worsened,svm,12360,where can i find a repository for older unsupported releases ?,6,163837,where do i find older ubuntu versions ( specifically 11.10 ),1,1.0789016599491985,0.3714927016920429,0.1148470917434275,0.2222222222222222,0
+svm,worsened,bm25,20015,firefox application associations not working,1,288947,is there any application for editing the file type associations ?,0,99.56851,0.4983911240257243,0.2562354507297401,0.1428571428571428,6
+svm,worsened,bm25,20015,firefox application associations not working,2,79592,firefox : open downloaded files with system default application,1,85.11077,0.2828952730893886,0.2669887127972491,0.1666666666666666,4
+svm,worsened,bm25,20015,firefox application associations not working,3,146046,vlc as standard for avi files,0,83.15021,0.0,0.21270485210017,0.0,1
+svm,worsened,svm,20015,firefox application associations not working,1,288947,is there any application for editing the file type associations ?,0,2.4961757304959313,0.4983911240257243,0.2562354507297401,0.1428571428571428,6
+svm,worsened,svm,20015,firefox application associations not working,2,16580,where are file associations stored ?,0,2.336736812859165,0.4658500586368073,0.2584437252307252,0.1,1
+svm,worsened,svm,20015,firefox application associations not working,3,71701,how to find the default file format associations & applications menu,0,1.8450561450804228,0.3951908631061724,0.2228930613940787,0.0666666666666666,6
+svm,worsened,svm,20015,firefox application associations not working,4,79592,firefox : open downloaded files with system default application,1,1.2687260639938054,0.2828952730893886,0.2669887127972491,0.1666666666666666,4
+knn,improved,bm25,22667,why is the firewall disabled by default ?,1,30781,see configured rules even when inactive,0,47.754787,0.0,0.3794188590778163,0.0,2
+knn,improved,bm25,22667,why is the firewall disabled by default ?,2,256068,firewall ufw is `` enable and active '' but gufw is off,0,40.43027,0.2779279715523712,0.4273894950530378,0.1176470588235294,4
+knn,improved,bm25,22667,why is the firewall disabled by default ?,3,417998,why ubuntu firewall not showing verbose ?,0,39.037132,0.4070685676442568,0.2225785126445767,0.25,1
+knn,improved,bm25,22667,why is the firewall disabled by default ?,4,448206,ufw firewall disabled - how to turn it back on ?,1,37.397774,0.4550893281703155,0.2729982989345713,0.1875,3
+knn,improved,knn,22667,why is the firewall disabled by default ?,1,15564,ubuntu comes with firewall by default ?,0,1.0,0.5933760836652182,0.2391638605062949,0.3636363636363636,1
+knn,improved,knn,22667,why is the firewall disabled by default ?,2,448206,ufw firewall disabled - how to turn it back on ?,1,1.0,0.4550893281703155,0.2729982989345713,0.1875,3
+knn,improved,knn,22667,why is the firewall disabled by default ?,3,101581,how can i use ubuntu as firewall server,0,0.98,0.3668238194208838,0.2412975167190321,0.0666666666666666,0
+knn,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,1,10036,why when i log in my two screens shows the same image automatically ?,0,97.729546,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+knn,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,2,88476,graphics driver for intel mobile 4 chipset,0,97.48037,0.0,0.3406432952355667,0.0,2
+knn,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,3,121978,graphics driver update for dell v3400,0,89.18885,0.0,0.3264020806186377,0.0,1
+knn,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,8,166968,/etc/x11/xorg.conf file is not available,1,83.073975,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+knn,improved,knn,25746,/etc/x11/xorg.conf does n't exist ?,1,166968,/etc/x11/xorg.conf file is not available,1,1.0,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+knn,improved,knn,25746,/etc/x11/xorg.conf does n't exist ?,2,8334,trying to use gnome-shell but it will not work,0,0.88,0.0,0.3497405281435712,0.0,4
+knn,improved,knn,25746,/etc/x11/xorg.conf does n't exist ?,3,88476,graphics driver for intel mobile 4 chipset,0,0.86,0.0,0.3406432952355667,0.0,2
+knn,improved,bm25,42281,change default 'open with ' for document folder,1,409436,ubuntu 13.10 documents folder disappeared,0,34.634598,0.1293319355012428,0.309900293394804,0.0833333333333333,3
+knn,improved,bm25,42281,change default 'open with ' for document folder,2,473946,document 's default location has been changed,0,31.05635,0.2920070849167752,0.2534369237541346,0.1538461538461538,1
+knn,improved,bm25,42281,change default 'open with ' for document folder,3,360159,how can i change the default folder location that nautilus opens ?,0,30.915524,0.2738974042976588,0.1106836692691091,0.1764705882352941,4
+knn,improved,bm25,42281,change default 'open with ' for document folder,4,42278,change default `` open with '' for documents directory,1,30.376884,0.2827949515655393,0.302133558593991,0.3076923076923077,1
+knn,improved,knn,42281,change default 'open with ' for document folder,1,425327,ca n't change to document directory,0,1.0,0.3909497922716262,0.2270764760337737,0.1666666666666666,2
+knn,improved,knn,42281,change default 'open with ' for document folder,2,441177,change default user folder paths in xubuntu,0,0.98,0.2949612209823543,0.2406440898327032,0.25,1
+knn,improved,knn,42281,change default 'open with ' for document folder,3,42278,change default `` open with '' for documents directory,1,0.94,0.2827949515655393,0.302133558593991,0.3076923076923077,1
+knn,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,1,137399,minecraft server automaticly moves to home folder,0,58.524086,0.1805662334516702,0.2690145364526676,0.1764705882352941,6
+knn,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,2,201266,can i install ubuntu one server on my private cloud ?,1,53.827644,0.2588390421360631,0.2521520716274024,0.2631578947368421,2
+knn,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,3,318081,gui for server editions,0,50.968746,0.0939462168477446,0.2543417824981922,0.0625,9
+knn,worsened,knn,3678,how to make my own dropbox / ubuntu one server at home ?,1,78876,how to set-up my own cloud server ?,0,0.98,0.3760249561003949,0.2643790407034013,0.4,5
+knn,worsened,knn,3678,how to make my own dropbox / ubuntu one server at home ?,2,295019,how to make home pc into ubuntu server,0,0.98,0.4279537357262518,0.2248807640205406,0.4,5
+knn,worsened,knn,3678,how to make my own dropbox / ubuntu one server at home ?,3,47532,autostart dropbox in lubuntu,0,0.96,0.2346447406476433,0.2192156900430126,0.0625,9
+knn,worsened,knn,3678,how to make my own dropbox / ubuntu one server at home ?,5,201266,can i install ubuntu one server on my private cloud ?,1,0.94,0.2588390421360631,0.2521520716274024,0.2631578947368421,2
+knn,worsened,bm25,20015,firefox application associations not working,1,288947,is there any application for editing the file type associations ?,0,99.56851,0.4983911240257243,0.2562354507297401,0.1428571428571428,6
+knn,worsened,bm25,20015,firefox application associations not working,2,79592,firefox : open downloaded files with system default application,1,85.11077,0.2828952730893886,0.2669887127972491,0.1666666666666666,4
+knn,worsened,bm25,20015,firefox application associations not working,3,146046,vlc as standard for avi files,0,83.15021,0.0,0.21270485210017,0.0,1
+knn,worsened,knn,20015,firefox application associations not working,1,16580,where are file associations stored ?,0,1.0,0.4658500586368073,0.2584437252307252,0.1,1
+knn,worsened,knn,20015,firefox application associations not working,2,71701,how to find the default file format associations & applications menu,0,0.98,0.3951908631061724,0.2228930613940787,0.0666666666666666,6
+knn,worsened,knn,20015,firefox application associations not working,3,288947,is there any application for editing the file type associations ?,0,0.98,0.4983911240257243,0.2562354507297401,0.1428571428571428,6
+knn,worsened,knn,20015,firefox application associations not working,4,79592,firefox : open downloaded files with system default application,1,0.96,0.2828952730893886,0.2669887127972491,0.1666666666666666,4
+knn,worsened,bm25,26150,is there a shortcut key for accessing the menu bar ?,1,33554,is there a way to access session menu with keyboard shortcut ?,0,75.62364,0.4371983481580868,0.48188284630726,0.3529411764705882,1
+knn,worsened,bm25,26150,is there a shortcut key for accessing the menu bar ?,2,154270,move firefox 13 menu bar to global menu bar in unity,0,69.50449,0.3606214741565553,0.3985972962693813,0.1111111111111111,0
+knn,worsened,bm25,26150,is there a shortcut key for accessing the menu bar ?,3,332110,how do i display menu of an application using shortcut,1,66.40532,0.2787081074095758,0.3473036128184603,0.1052631578947368,1
+knn,worsened,knn,26150,is there a shortcut key for accessing the menu bar ?,1,33554,is there a way to access session menu with keyboard shortcut ?,0,1.0,0.4371983481580868,0.48188284630726,0.3529411764705882,1
+knn,worsened,knn,26150,is there a shortcut key for accessing the menu bar ?,2,37799,menu bar for thunderbird,0,1.0,0.4149510688692565,0.4480588120906257,0.25,7
+knn,worsened,knn,26150,is there a shortcut key for accessing the menu bar ?,3,39941,how do i change the super key dash shortcut menu,0,1.0,0.4250610088468164,0.3624538256603896,0.2352941176470588,1
+knn,worsened,knn,26150,is there a shortcut key for accessing the menu bar ?,14,332110,how do i display menu of an application using shortcut,1,0.96,0.2787081074095758,0.3473036128184603,0.1052631578947368,1
+decision_tree,improved,bm25,22667,why is the firewall disabled by default ?,1,30781,see configured rules even when inactive,0,47.754787,0.0,0.3794188590778163,0.0,2
+decision_tree,improved,bm25,22667,why is the firewall disabled by default ?,2,256068,firewall ufw is `` enable and active '' but gufw is off,0,40.43027,0.2779279715523712,0.4273894950530378,0.1176470588235294,4
+decision_tree,improved,bm25,22667,why is the firewall disabled by default ?,3,417998,why ubuntu firewall not showing verbose ?,0,39.037132,0.4070685676442568,0.2225785126445767,0.25,1
+decision_tree,improved,bm25,22667,why is the firewall disabled by default ?,4,448206,ufw firewall disabled - how to turn it back on ?,1,37.397774,0.4550893281703155,0.2729982989345713,0.1875,3
+decision_tree,improved,decision_tree,22667,why is the firewall disabled by default ?,1,15564,ubuntu comes with firewall by default ?,0,0.9890140071408954,0.5933760836652182,0.2391638605062949,0.3636363636363636,1
+decision_tree,improved,decision_tree,22667,why is the firewall disabled by default ?,2,417998,why ubuntu firewall not showing verbose ?,0,0.9890140071408954,0.4070685676442568,0.2225785126445767,0.25,1
+decision_tree,improved,decision_tree,22667,why is the firewall disabled by default ?,3,448206,ufw firewall disabled - how to turn it back on ?,1,0.9890140071408954,0.4550893281703155,0.2729982989345713,0.1875,3
+decision_tree,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,1,10036,why when i log in my two screens shows the same image automatically ?,0,97.729546,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+decision_tree,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,2,88476,graphics driver for intel mobile 4 chipset,0,97.48037,0.0,0.3406432952355667,0.0,2
+decision_tree,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,3,121978,graphics driver update for dell v3400,0,89.18885,0.0,0.3264020806186377,0.0,1
+decision_tree,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,8,166968,/etc/x11/xorg.conf file is not available,1,83.073975,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+decision_tree,improved,decision_tree,25746,/etc/x11/xorg.conf does n't exist ?,1,166968,/etc/x11/xorg.conf file is not available,1,0.9890140071408954,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+decision_tree,improved,decision_tree,25746,/etc/x11/xorg.conf does n't exist ?,2,10036,why when i log in my two screens shows the same image automatically ?,0,0.9587345254470426,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+decision_tree,improved,decision_tree,25746,/etc/x11/xorg.conf does n't exist ?,3,8334,trying to use gnome-shell but it will not work,0,0.8708272859216255,0.0,0.3497405281435712,0.0,4
+decision_tree,improved,bm25,48331,how do i encrypt ext4 home folder partition ?,1,56344,how to move $ home to an encrypted partition ?,0,96.67242,0.2702388563383964,0.3867356790891217,0.2857142857142857,1
+decision_tree,improved,bm25,48331,how do i encrypt ext4 home folder partition ?,2,7255,is the swap partition encrypted ?,0,96.44182,0.1482907260310779,0.3509112714575244,0.1538461538461538,3
+decision_tree,improved,bm25,48331,how do i encrypt ext4 home folder partition ?,3,191779,how do i encrypt the / partition but not the whole disk ?,0,92.22307,0.4420161486324078,0.3080719987972137,0.4,4
+decision_tree,improved,bm25,48331,how do i encrypt ext4 home folder partition ?,5,1081,how do i encrypt my home partition ?,1,90.195015,0.7749700356987701,0.3102457946465569,0.7,1
+decision_tree,improved,decision_tree,48331,how do i encrypt ext4 home folder partition ?,1,1081,how do i encrypt my home partition ?,1,0.9890140071408954,0.7749700356987701,0.3102457946465569,0.7,1
+decision_tree,improved,decision_tree,48331,how do i encrypt ext4 home folder partition ?,2,191779,how do i encrypt the / partition but not the whole disk ?,0,0.9890140071408954,0.4420161486324078,0.3080719987972137,0.4,4
+decision_tree,improved,decision_tree,48331,how do i encrypt ext4 home folder partition ?,3,192087,encrypt folders out of home,0,0.9890140071408954,0.4823199937539552,0.300600512257867,0.1666666666666666,4
+decision_tree,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,1,137399,minecraft server automaticly moves to home folder,0,58.524086,0.1805662334516702,0.2690145364526676,0.1764705882352941,6
+decision_tree,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,2,201266,can i install ubuntu one server on my private cloud ?,1,53.827644,0.2588390421360631,0.2521520716274024,0.2631578947368421,2
+decision_tree,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,3,318081,gui for server editions,0,50.968746,0.0939462168477446,0.2543417824981922,0.0625,9
+decision_tree,worsened,decision_tree,3678,how to make my own dropbox / ubuntu one server at home ?,1,295019,how to make home pc into ubuntu server,0,0.9890140071408954,0.4279537357262518,0.2248807640205406,0.4,5
+decision_tree,worsened,decision_tree,3678,how to make my own dropbox / ubuntu one server at home ?,2,78876,how to set-up my own cloud server ?,0,0.9614711033274956,0.3760249561003949,0.2643790407034013,0.4,5
+decision_tree,worsened,decision_tree,3678,how to make my own dropbox / ubuntu one server at home ?,3,355221,starting dropbox on its own without any user intervention,0,0.9614711033274956,0.3060035252058798,0.2733678424148095,0.1,4
+decision_tree,worsened,decision_tree,3678,how to make my own dropbox / ubuntu one server at home ?,6,130414,ubuntu in virtualbox in dropbox or cloud ?,1,0.931740614334471,0.2447672981530508,0.2474693609954371,0.1764705882352941,5
+decision_tree,worsened,bm25,8508,rss torrent software,1,24229,is there an rss feed of ubuntu release torrent files,0,55.538105,0.5925571665540369,0.3270184829055539,0.1818181818181818,7
+decision_tree,worsened,bm25,8508,rss torrent software,2,97830,how do i get evolution mail 's rss to work ?,0,53.67089,0.4240382352176063,0.3700093382610549,0.0769230769230769,8
+decision_tree,worsened,bm25,8508,rss torrent software,3,9757,which is the most up to date and modern rss feed reader ?,1,44.627598,0.3104449224136672,0.314395529008555,0.0666666666666666,10
+decision_tree,worsened,decision_tree,8508,rss torrent software,1,8177,simple rss feed manipulation software,0,0.9890140071408954,0.4577679901127796,0.1886654464843845,0.3333333333333333,2
+decision_tree,worsened,decision_tree,8508,rss torrent software,2,24229,is there an rss feed of ubuntu release torrent files,0,0.9890140071408954,0.5925571665540369,0.3270184829055539,0.1818181818181818,7
+decision_tree,worsened,decision_tree,8508,rss torrent software,3,61248,how do i add an rss feed in evolution ?,0,0.9890140071408954,0.3959720791216991,0.2433016141409728,0.0833333333333333,7
+decision_tree,worsened,decision_tree,8508,rss torrent software,5,340506,is there any command-line rss feed file grabber ?,1,0.9890140071408954,0.3889060477998716,0.3107416641218455,0.0909090909090909,6
+decision_tree,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,1,187395,download wubi 10.04,1,36.30994,0.0,0.2408035441663942,0.0,8
+decision_tree,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,2,96237,where can i find gnome-classic themes ?,0,35.851852,0.2989586272680275,0.2845848200245455,0.3846153846153846,4
+decision_tree,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,3,293948,where to find older source & binary package versions ?,0,35.776085,0.3549157236685669,0.1821627218485323,0.2352941176470588,1
+decision_tree,worsened,decision_tree,12360,where can i find a repository for older unsupported releases ?,1,425246,where can i find btnx ?,0,0.9890140071408954,0.4892268010780704,0.0839135847133703,0.4166666666666667,5
+decision_tree,worsened,decision_tree,12360,where can i find a repository for older unsupported releases ?,2,432225,where to find the images for old ubuntu beta releases ?,0,0.9890140071408954,0.4346648697341329,0.0559031674896039,0.2941176470588235,0
+decision_tree,worsened,decision_tree,12360,where can i find a repository for older unsupported releases ?,3,96237,where can i find gnome-classic themes ?,0,0.9614711033274956,0.2989586272680275,0.2845848200245455,0.3846153846153846,4
+decision_tree,worsened,decision_tree,12360,where can i find a repository for older unsupported releases ?,8,318413,downloading older versions of ubuntu,1,0.931740614334471,0.2359497227202812,0.2244518850742998,0.0666666666666666,6
+random_forest,improved,bm25,3659,downgrade from one version to a previous version ?,1,418487,how to downgrade to a specific ppa version of libreoffice ?,0,61.843994,0.4930990682340985,0.2861397106645507,0.3846153846153846,2
+random_forest,improved,bm25,3659,downgrade from one version to a previous version ?,2,17305,netbook remix 10.04 to 10.10 upgrade using alternate iso,0,52.727055,0.0139015505626483,0.3196408671305524,0.0625,0
+random_forest,improved,bm25,3659,downgrade from one version to a previous version ?,3,207846,how to downgrade from gnome shell 3.6.1 ?,0,52.394608,0.2753258451527513,0.2092647244551014,0.3333333333333333,1
+random_forest,improved,bm25,3659,downgrade from one version to a previous version ?,13,461567,downgrade from 14.04 to 12.04,1,46.995155,0.4192531198274399,0.1985218925738677,0.3,4
+random_forest,improved,random_forest,3659,downgrade from one version to a previous version ?,1,418487,how to downgrade to a specific ppa version of libreoffice ?,0,0.9971248273937532,0.4930990682340985,0.2861397106645507,0.3846153846153846,2
+random_forest,improved,random_forest,3659,downgrade from one version to a previous version ?,2,461567,downgrade from 14.04 to 12.04,1,0.9800930307714224,0.4192531198274399,0.1985218925738677,0.3,4
+random_forest,improved,random_forest,3659,downgrade from one version to a previous version ?,3,29154,upgrading from a previous version of ubuntu,0,0.9763617285360492,0.6408331643247441,0.2513518790272301,0.3636363636363636,2
+random_forest,improved,bm25,22667,why is the firewall disabled by default ?,1,30781,see configured rules even when inactive,0,47.754787,0.0,0.3794188590778163,0.0,2
+random_forest,improved,bm25,22667,why is the firewall disabled by default ?,2,256068,firewall ufw is `` enable and active '' but gufw is off,0,40.43027,0.2779279715523712,0.4273894950530378,0.1176470588235294,4
+random_forest,improved,bm25,22667,why is the firewall disabled by default ?,3,417998,why ubuntu firewall not showing verbose ?,0,39.037132,0.4070685676442568,0.2225785126445767,0.25,1
+random_forest,improved,bm25,22667,why is the firewall disabled by default ?,4,448206,ufw firewall disabled - how to turn it back on ?,1,37.397774,0.4550893281703155,0.2729982989345713,0.1875,3
+random_forest,improved,random_forest,22667,why is the firewall disabled by default ?,1,15564,ubuntu comes with firewall by default ?,0,0.9949344340425026,0.5933760836652182,0.2391638605062949,0.3636363636363636,1
+random_forest,improved,random_forest,22667,why is the firewall disabled by default ?,2,448206,ufw firewall disabled - how to turn it back on ?,1,0.9905052720827564,0.4550893281703155,0.2729982989345713,0.1875,3
+random_forest,improved,random_forest,22667,why is the firewall disabled by default ?,3,256068,firewall ufw is `` enable and active '' but gufw is off,0,0.985913068015462,0.2779279715523712,0.4273894950530378,0.1176470588235294,4
+random_forest,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,1,10036,why when i log in my two screens shows the same image automatically ?,0,97.729546,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+random_forest,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,2,88476,graphics driver for intel mobile 4 chipset,0,97.48037,0.0,0.3406432952355667,0.0,2
+random_forest,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,3,121978,graphics driver update for dell v3400,0,89.18885,0.0,0.3264020806186377,0.0,1
+random_forest,improved,bm25,25746,/etc/x11/xorg.conf does n't exist ?,8,166968,/etc/x11/xorg.conf file is not available,1,83.073975,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+random_forest,improved,random_forest,25746,/etc/x11/xorg.conf does n't exist ?,1,166968,/etc/x11/xorg.conf file is not available,1,0.9737222760467108,0.5580077000351414,0.3059952757244988,0.1111111111111111,0
+random_forest,improved,random_forest,25746,/etc/x11/xorg.conf does n't exist ?,2,10036,why when i log in my two screens shows the same image automatically ?,0,0.8948180108785835,0.0146473273848527,0.4142604232003581,0.0555555555555555,9
+random_forest,improved,random_forest,25746,/etc/x11/xorg.conf does n't exist ?,3,8334,trying to use gnome-shell but it will not work,0,0.8944608404446777,0.0,0.3497405281435712,0.0,4
+random_forest,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,1,137399,minecraft server automaticly moves to home folder,0,58.524086,0.1805662334516702,0.2690145364526676,0.1764705882352941,6
+random_forest,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,2,201266,can i install ubuntu one server on my private cloud ?,1,53.827644,0.2588390421360631,0.2521520716274024,0.2631578947368421,2
+random_forest,worsened,bm25,3678,how to make my own dropbox / ubuntu one server at home ?,3,318081,gui for server editions,0,50.968746,0.0939462168477446,0.2543417824981922,0.0625,9
+random_forest,worsened,random_forest,3678,how to make my own dropbox / ubuntu one server at home ?,1,295019,how to make home pc into ubuntu server,0,0.982099097854281,0.4279537357262518,0.2248807640205406,0.4,5
+random_forest,worsened,random_forest,3678,how to make my own dropbox / ubuntu one server at home ?,2,355221,starting dropbox on its own without any user intervention,0,0.9750698664199312,0.3060035252058798,0.2733678424148095,0.1,4
+random_forest,worsened,random_forest,3678,how to make my own dropbox / ubuntu one server at home ?,3,78876,how to set-up my own cloud server ?,0,0.9726274103756948,0.3760249561003949,0.2643790407034013,0.4,5
+random_forest,worsened,random_forest,3678,how to make my own dropbox / ubuntu one server at home ?,6,130414,ubuntu in virtualbox in dropbox or cloud ?,1,0.9195647957647536,0.2447672981530508,0.2474693609954371,0.1764705882352941,5
+random_forest,worsened,bm25,8508,rss torrent software,1,24229,is there an rss feed of ubuntu release torrent files,0,55.538105,0.5925571665540369,0.3270184829055539,0.1818181818181818,7
+random_forest,worsened,bm25,8508,rss torrent software,2,97830,how do i get evolution mail 's rss to work ?,0,53.67089,0.4240382352176063,0.3700093382610549,0.0769230769230769,8
+random_forest,worsened,bm25,8508,rss torrent software,3,9757,which is the most up to date and modern rss feed reader ?,1,44.627598,0.3104449224136672,0.314395529008555,0.0666666666666666,10
+random_forest,worsened,random_forest,8508,rss torrent software,1,24229,is there an rss feed of ubuntu release torrent files,0,0.9972350912663398,0.5925571665540369,0.3270184829055539,0.1818181818181818,7
+random_forest,worsened,random_forest,8508,rss torrent software,2,97830,how do i get evolution mail 's rss to work ?,0,0.9939135390784354,0.4240382352176063,0.3700093382610549,0.0769230769230769,8
+random_forest,worsened,random_forest,8508,rss torrent software,3,8177,simple rss feed manipulation software,0,0.9927919835594008,0.4577679901127796,0.1886654464843845,0.3333333333333333,2
+random_forest,worsened,random_forest,8508,rss torrent software,4,340506,is there any command-line rss feed file grabber ?,1,0.991599215750148,0.3889060477998716,0.3107416641218455,0.0909090909090909,6
+random_forest,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,1,187395,download wubi 10.04,1,36.30994,0.0,0.2408035441663942,0.0,8
+random_forest,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,2,96237,where can i find gnome-classic themes ?,0,35.851852,0.2989586272680275,0.2845848200245455,0.3846153846153846,4
+random_forest,worsened,bm25,12360,where can i find a repository for older unsupported releases ?,3,293948,where to find older source & binary package versions ?,0,35.776085,0.3549157236685669,0.1821627218485323,0.2352941176470588,1
+random_forest,worsened,random_forest,12360,where can i find a repository for older unsupported releases ?,1,96237,where can i find gnome-classic themes ?,0,0.9798693387130658,0.2989586272680275,0.2845848200245455,0.3846153846153846,4
+random_forest,worsened,random_forest,12360,where can i find a repository for older unsupported releases ?,2,199492,where can i find my unity to download,0,0.9589642023141748,0.3507619405368964,0.2462214531128095,0.2666666666666666,3
+random_forest,worsened,random_forest,12360,where can i find a repository for older unsupported releases ?,3,425246,where can i find btnx ?,0,0.9523475078862323,0.4892268010780704,0.0839135847133703,0.4166666666666667,5
+random_forest,worsened,random_forest,12360,where can i find a repository for older unsupported releases ?,4,318413,downloading older versions of ubuntu,1,0.948448156207742,0.2359497227202812,0.2244518850742998,0.0666666666666666,6
